@@ -1,0 +1,10 @@
+/.git/
+/.gitignore
+/.env*
+/bin/
+/obj/
+/client/node_modules/
+/client/dist/
+/docs/
+/.dockerignore
+/Dockerfile*
