@@ -6,7 +6,7 @@ using Microsoft.AspNetCore.WebUtilities;
 
 namespace EsignatureDemo.Infrastructure;
 
-// Writes every framework-generated problem (validation, 401, 404, 400, 500...) in the error shape of openapi.yaml
+// Writes every framework-generated problem (validation, 401, 404, 400, 500...) in the API's own error shape
 // instead of RFC 9457 problem details.
 public class ApiErrorWriter : IProblemDetailsWriter
 {
